@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
+  <title>DSfiy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="auth" class="overlay">
+    <div class="card auth">
+      <h2>DSfiy</h2>
+      <p>Iniciando o aplicativo...</p>
+    </div>
+  </div>
+  <div id="modal" class="overlay hidden"></div>
+  <div id="app" class="hidden">
+    <aside>
+      <div class="logo"><i class="mini-vinyl"></i>DSfiy</div>
+      <nav id="nav"></nav>
+      <h6>PLAYLISTS</h6>
+      <div id="pls"></div>
+      <button class="ghost" data-act="newpl">+ New playlist</button>
+      <input id="q" placeholder="Search...">
+    </aside>
+    <main id="view"></main>
+    <div class="discwrap">
+      <div class="arm"></div>
+      <div class="disc"><div class="vinyl"></div><canvas id="eq" width="160" height="160"></canvas></div>
+    </div>
+    <footer>
+      <div id="me" data-act="profile"></div>
+      <span id="toast"></span>
+      <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8">
+    </footer>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
